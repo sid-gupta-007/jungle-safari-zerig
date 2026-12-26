@@ -46,7 +46,7 @@ export function createMovementState() {
 export function parseInput(keys = {
     w: false, a: false, s: false, d: false,
     space: false, e: false, q: false
-}) {}) {
+}) {
     return {
         forward: !!(keys.w || keys.W || keys.ArrowUp),
         backward: !!(keys.s || keys.S || keys.ArrowDown),

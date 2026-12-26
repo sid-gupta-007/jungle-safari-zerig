@@ -1,4 +1,4 @@
-import * as THREE from 'three';
+const THREE = globalThis.THREE;
 
 // Wildlife animation system
 export class Wildlife {

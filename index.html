@@ -1,28 +1,17 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>3D Globe</title>
-    <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><path d='M32 4C16.48 4 4 16.48 4 32s12.48 28 32 28 28-12.48 32-28-12.48-28-32-28zm0 58c-15.46 0-28-12.54-28-28s12.54-28 28-28 28 12.54 28 28-12.54 28-28 28zm0-48c-13.26 0-24 10.74-24 24s10.74 24 24 24 24-10.74 24-24zm0 128c-11.04 0-20-8.96-20-20s8.96-20 20-20 20 8.96 20 20zm0-40c-5.52 0-10-4.48-10-10s4.48-10 10-10 10 4.48 10 10zm0-50c-8.28 0-15-6.72-15-15s6.72-15 15-15 15 6.72 15 15z' fill='currentColor'/></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jungle Safari 3D — Zerig</title>
+    <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><circle cx='32' cy='32' r='28' fill='%23166534'/><circle cx='32' cy='32' r='16' fill='%234ade80'/></svg>" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<canvas id="three-canvas"></canvas>
-    <div id="container"></div>
-    <div id="hud">
-        <div id="hud-content">
-            Lat/Lon: 0.00° N, 0.00° E
-            Speed: 0 km/h
-            Biome: Ocean
-            Controls
-            Drag Rotate Globe
-            Scroll Zoom In/Out
-            Click Select Location
-            Open Map / Globe View
-        </div>
-    </div>
-    <button id="btn-toggle-globe">Toggle Globe</button>
     <canvas id="three-canvas"></canvas>
-    <script type="module" src="js/main.js"></script>
+    <script src="https://unpkg.com/three@0.145.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/bundle.js"></script>
 </body>
 </html>
