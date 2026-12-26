@@ -11,6 +11,13 @@
  * @param {number} z World Z coordinate
  * @returns {number} Center X offset of the path
  */
+export const BIOMES = {
+    Ocean: { color: 0x14532d, fogColor: 0x14532d, skyColor: 0x86efac },
+    Ocean: { color: 0x14532d, fogColor: 0x14532d, skyColor: 0x86efac },
+    Forest: { color: 0x228B22, fogColor: 0x228B22, skyColor: 0x86efac },
+    Mountain: { color: 0x808080, fogColor: 0x808080, skyColor: 0x86efac }
+};
+
 export function getPathOffsetX(z) {
     return Math.sin(z * 0.005) * 45 + Math.sin(z * 0.002) * 80;
 }

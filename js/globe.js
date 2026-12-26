@@ -23,6 +23,17 @@ export function convertWorldToGlobe(x, y, z) {
 export class GlobeMap {
     constructor(onSelectBiome) {
         this.onSelectBiome = onSelectBiome;
+        this.map = L.map('globe-map', {
+            zoomControl: false,
+            scrollWheelZoom: false
+        });
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(this.map);
+        this.marker = L.marker([0, 0]).addTo(this.map);
+    }
+    constructor(onSelectBiome) {
+        this.onSelectBiome = onSelectBiome;
         this.container = null;
         this.map = null;
         this.marker = null;

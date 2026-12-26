@@ -43,7 +43,10 @@ export function createMovementState() {
  * @param {Object} keys - Map of active keys, e.g. { w: true, a: false, ... } or action flags
  * @returns {Object} Normalized control inputs
  */
-export function parseInput(keys = {}) {
+export function parseInput(keys = {
+    w: false, a: false, s: false, d: false,
+    space: false, e: false, q: false
+}) {}) {
     return {
         forward: !!(keys.w || keys.W || keys.ArrowUp),
         backward: !!(keys.s || keys.S || keys.ArrowDown),
