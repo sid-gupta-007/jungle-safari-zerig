@@ -1,0 +1,34 @@
+{
+  "plan-canvas": {
+    "source": "ecc:plan-canvas",
+    "path": ".agents/skills/plan-canvas"
+  },
+  "plan-orchestrate": {
+    "source": "ecc:plan-orchestrate",
+    "path": ".agents/skills/plan-orchestrate"
+  },
+  "plankton-code-quality": {
+    "source": "ecc:plankton-code-quality",
+    "path": ".agents/skills/plankton-code-quality"
+  },
+  "security-bounty-hunter": {
+    "source": "ecc:security-bounty-hunter",
+    "path": ".agents/skills/security-bounty-hunter"
+  },
+  "security-review": {
+    "source": "ecc:security-review",
+    "path": ".agents/skills/security-review"
+  },
+  "security-scan": {
+    "source": "ecc:security-scan",
+    "path": ".agents/skills/security-scan"
+  },
+  "tdd-workflow": {
+    "source": "ecc:tdd-workflow",
+    "path": ".agents/skills/tdd-workflow"
+  },
+  "test-collaboration": {
+    "source": "ecc:test-collaboration",
+    "path": ".agents/skills/test-collaboration"
+  }
+}
